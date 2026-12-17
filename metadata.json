@@ -1,0 +1,6 @@
+{
+  "name": "RGUKT Attend",
+  "description": "RGUKT Ongole Attendance Tracker with timetable, schedule changes, student profiles, and CSV/JSON reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
